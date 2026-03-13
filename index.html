@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Best Inginer AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet"/>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1a0010 0%, #3d0030 40%, #1a0010 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Dancing Script', cursive;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Floating hearts background */
+    body::before {
+      content: '♥ ♡ ♥ ♡ ♥ ♡ ♥ ♡ ♥ ♡ ♥ ♡ ♥ ♡ ♥ ♡';
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      font-size: 1.5rem;
+      color: rgba(255, 105, 180, 0.08);
+      word-break: break-all;
+      letter-spacing: 2rem;
+      line-height: 4rem;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .card {
+      position: relative;
+      z-index: 1;
+      background: linear-gradient(160deg, #2d0020 0%, #1a0010 100%);
+      border: 2px solid rgba(255, 105, 180, 0.3);
+      border-radius: 30px;
+      padding: 60px 70px;
+      max-width: 720px;
+      width: 90%;
+      text-align: center;
+      box-shadow:
+        0 0 60px rgba(255, 20, 147, 0.25),
+        0 0 120px rgba(255, 20, 147, 0.1),
+        inset 0 0 40px rgba(255, 20, 147, 0.05);
+    }
+
+    .sparkle {
+      font-size: 2rem;
+      display: block;
+      margin-bottom: 10px;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.2); opacity: 0.7; }
+    }
+
+    .greeting {
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.5rem;
+      color: #ff85c0;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .name {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      letter-spacing: 4px;
+      font-size: clamp(2.2rem, 6vw, 3.5rem);
+      background: linear-gradient(90deg, #ff69b4, #ff1493, #ff85c0, #ff1493, #ff69b4);
+      background-size: 200%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: shimmer 3s linear infinite;
+      margin-bottom: 20px;
+      line-height: 1.3;
+    }
+
+    @keyframes shimmer {
+      0% { background-position: 0% }
+      100% { background-position: 200% }
+    }
+
+    .divider {
+      width: 80px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #ff69b4, transparent);
+      margin: 20px auto;
+    }
+
+    .title {
+      font-family: 'Dancing Script', cursive;
+      font-size: clamp(1.6rem, 4vw, 2.5rem);
+      color: #ffb6d9;
+      line-height: 1.5;
+    }
+
+    .title span {
+      color: #ff1493;
+      font-weight: 700;
+    }
+
+    .location {
+      margin-top: 15px;
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.3rem;
+      color: #c2608e;
+      letter-spacing: 1px;
+    }
+
+    .hearts-row {
+      margin-top: 30px;
+      font-size: 1.4rem;
+      color: #ff69b4;
+      letter-spacing: 8px;
+      animation: pulse 2.5s ease-in-out infinite;
+    }
+
+    /* Glow orbs */
+    .orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.15;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .orb1 {
+      width: 400px; height: 400px;
+      background: #ff69b4;
+      top: -100px; left: -100px;
+    }
+    .orb2 {
+      width: 300px; height: 300px;
+      background: #ff1493;
+      bottom: -80px; right: -80px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+
+  <div class="card">
+    <span class="sparkle">✨</span>
+    <p class="greeting">Te saluta</p>
+    <h1 class="name">GABRIELA ISAC</h1>
+    <div class="divider"></div>
+    <p class="title">
+      primul <span>Vibe Coder</span><br/>
+      din Piatra Neamt!
+    </p>
+    <p class="location">📍 Piatra Neamt, Romania</p>
+    <div class="hearts-row">♥ ♥ ♥</div>
+  </div>
+
+</body>
+</html>
